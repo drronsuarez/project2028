@@ -6,22 +6,28 @@ We are finding better ways to build software by building it, and by helping othe
 
 Through this work we have come to value:
 
-**Commons** over enclosure
+**Commons over enclosure**
+
 What many people hold, govern, and improve together is worth more than what a few can own, meter, and lock.
 
-**Creation** over extraction
+**Creation over extraction**
+
 Work that makes something new deserves more of the reward than work that collects a rent on something already made.
 
-**Explicit** over implicit
+**Explicit over implicit**
+
 A culture written down, reviewed, and versioned travels further than a culture absorbed by standing in the same room.
 
-**Judgment** over throughput
+**Judgment over throughput**
+
 What matters is the decision about what should exist, not the volume of what was produced.
 
-**Interoperability** over lock-in
+**Interoperability over lock-in**
+
 The right to leave with your data, your code, and your history matters more than the convenience of staying because there is no way out.
 
-**Dignity** over productivity
+**Dignity over productivity**
+
 People are the point of the work, not a resource in it.
 
 That is, while there is value in the items on the right, we value the items on the left more.
@@ -49,33 +55,33 @@ A manifesto that lives only in a room is a mood. This one lives in a repository.
 
 Fork it. Cut what does not fit your team, add the gates you actually keep, and put your own names on them.
 
-*La Lucha Continua.* The struggle continues with each new generation. Some of the newest members of the team never sit at the kitchen table, which is why the table has to be written down.
+La Lucha Continua. The struggle continues with each new generation. Some of the newest members of the team never sit at the kitchen table, which is why the table has to be written down.
 
 ## The shelf behind these values
 
-The form follows the Agile Manifesto of 2001. The six values draw on the books in the La Lucha list, curated by the Broadband Institute, and on Jason Goecke's essay "SDLC as Code: Codifying the Boundary of Humans and Agents."
+The form follows the Agile Manifesto of 2001. The six values draw on the books in the [La Lucha list](https://bookshop.org/lists/la-lucha/), curated by the Broadband Institute, and on Jason Goecke's essay "SDLC as Code: Codifying the Boundary of Humans and Agents."
 
-### Commons over enclosure
+**Commons over enclosure**
 
 Elinor Ostrom's *Governing the Commons* showed that communities can govern shared resources without handing them to a state or a market. Ben Tarnoff's *Internet for the People* argues that the internet's problems come from its privatization, and that it could be decommodified and run for the people who use it. Peter Kropotkin's *Mutual Aid* treated cooperation as a force in evolution, not a sentiment.
 
-### Creation over extraction
+**Creation over extraction**
 
 Mariana Mazzucato's *The Value of Everything* separates making value from claiming it, and *Mission Economy* makes public purpose the engine of innovation. Yanis Varoufakis's *Technofeudalism* and Cédric Durand's *How Silicon Valley Unleashed Techno-feudalism* describe an economy that lives on rent and cloud fiefdoms. Cecilia Rikap's *The Rulers* names the mechanism: Amazon, Microsoft, and Google hold intellectual monopolies over the knowledge the rest of the economy needs. Nick Srnicek's *Platform Capitalism* showed the platform as a business model built on extracting data.
 
-### Explicit over implicit
+**Explicit over implicit**
 
 Goecke's essay is the source. A culture that is not written down does not survive a reorg, a hiring spree, or the arrival of agents who cannot learn it by standing in the room. Yuval Noah Harari's *Sapiens* and *Nexus* trace the other half: how written records and shared stories let strangers cooperate at a scale no village could reach.
 
-### Judgment over throughput
+**Judgment over throughput**
 
 Goecke, quoting Chad Fowler: "If generation gets easier, judgment must get stricter." Fowler's alternative measure is yield, how much of what you produce survives, rather than throughput, how much you produce. Sun Tzu's *The Art of War* prizes the victory won without battle. Cory Doctorow's *The Reverse Centaur's Guide to Life After AI* supplies the picture of the alternative, a programmer made to crank out impossible amounts of code.
 
-### Interoperability over lock-in
+**Interoperability over lock-in**
 
 Doctorow's *The Internet Con* makes the case for interoperability and the right to leave. *Enshittification* shows what a platform does to its users once leaving is too expensive. *Chokepoint Capitalism*, written with Rebecca Giblin, shows the intermediaries that sit between creators and audiences and take a cut at every gate. Henry Farrell and Abraham Newman's *Underground Empire* shows what happens when those gates belong to a state. Jonathan Haskel and Stian Westlake's *Capitalism Without Capital* explains the economics of intangible assets, which scale without limit and tend to concentrate.
 
-### Dignity over productivity
+**Dignity over productivity**
 
 Pope Leo XIV's *Magnifica Humanitas* asks that technology serve the human person, and warns that AI "frequently forces workers to adapt to the speed and demands of machines, rather than machines being designed to support those who work." Isabella Weber's *Anti-Fascist Economics* puts affordability and dignity at the base of democracy. Sarah McNamara's *Ybor City* follows the immigrant workers who organized strikes and marched against fascism. David Graeber's *Debt* describes the moral claims people hold over one another, long before any ledger. Annaka Harris's *Conscious* keeps consciousness an open question, which is the right posture toward any claim that a model is thinking.
 
